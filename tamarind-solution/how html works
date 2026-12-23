@@ -1,0 +1,23 @@
+load html -> parse -> build DOM -> render
+
+{
+    Elementname: "main",
+    children: [
+        {
+            Elementname: "section",
+            children: []
+        },
+        {
+            Elementname: "section",
+            children: []
+        }
+    ]
+
+} 
+
+load css -> parse(resolves conflicts, it resoves other units to pixels) -> build CSSOM(+DOM) -> render
+ how resolve works?
+
+ 10% how the conversion happens?
+ step1: if it is for font?or length?
+user:  author: browser:
